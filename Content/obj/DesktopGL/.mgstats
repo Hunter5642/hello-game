@@ -1,0 +1,2 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"/Users/hunterrush/hello-game/Content/baseball.jpeg","/Users/hunterrush/hello-game/Content/bin/DesktopGL/baseball.xnb","TextureProcessor","Texture2DContent",4654,107237,0.497982
